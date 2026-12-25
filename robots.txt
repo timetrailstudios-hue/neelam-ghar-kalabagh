@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://timetrailstudios-hue.github.io/neelam-ghar-kalabagh/sitemap.xml
